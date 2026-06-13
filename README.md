@@ -372,6 +372,10 @@ The related papers are categorized as below:
 |:-------|:--------:|:-------:|:-------:|
 | [Learning both Weights and Connections for Efficient Neural Networks](https://arxiv.org/abs/1506.02626) | NeurIPS | `W`  | [PyTorch(3rd)](https://github.com/jack-willturner/DeepCompression-PyTorch) |
 
+## Efficient Architecture
+
+* [Genesis 2](https://github.com/larionovavi-stack/genesis2-cascade-moe) - Cascade MoE architecture with shared neuron pool — inherently parameter-efficient (no duplication between experts). CPU-only inference, 10,800+ experts in 3.5GB.
+
 ## Related Repo
 
 [Awesome-model-compression-and-acceleration](https://github.com/memoiry/Awesome-model-compression-and-acceleration)
@@ -387,3 +391,4 @@ The related papers are categorized as below:
 [knowledge-distillation-papers](https://github.com/lhyfst/knowledge-distillation-papers)
 
 [Network-Speed-and-Compression](https://github.com/mrgloom/Network-Speed-and-Compression)
+
